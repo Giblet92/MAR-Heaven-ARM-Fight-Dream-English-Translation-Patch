@@ -1,7 +1,6 @@
 # MÄR Heaven: ARM Fight Dream — English translation
 
-A fan translation of **MÄR Heaven: ARM Fight Dream**, the Japan-only PlayStation 2
-fighting game by Konami (SLPM-66156), into English.
+A fan translation of **MÄR Heaven: ARM Fight Dream**
 
 **Status:** in testing. Get the latest patch from [Releases](../../releases).
 
@@ -13,18 +12,9 @@ fighting game by Konami (SLPM-66156), into English.
   after a match
 - Official English names from the anime dub and the Viz manga
 
-The voices stay Japanese.
-
 ## Patching
 
 You need an ISO of your own Japanese disc. The patch only works on this exact file:
-
-| | |
-|---|---|
-| Size | 4,587,749,376 bytes |
-| CRC32 | `70395F18` |
-| MD5 | `30555c4676ab23fd2765d2c78c6c5be8` |
-| SHA-1 | `7c79ed69a3e7aee172331c359683981bc1fba219` |
 
 Apply the release's `.xdelta` to a copy of it with
 [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher), or with xdelta3:
