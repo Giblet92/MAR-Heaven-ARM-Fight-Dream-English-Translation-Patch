@@ -14,7 +14,7 @@ A fan translation of **MÄR Heaven: ARM Fight Dream**
 
 ## Patching
 
-You need an ISO of your own Japanese disc. The patch only works on this exact file:
+You need an ISO of your own Japanese disc. The patch only works on this exact file
 
 Apply the release's `.xdelta` to a copy of it with
 [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher), or with xdelta3:
