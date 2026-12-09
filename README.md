@@ -7,7 +7,7 @@ A fan translation of **MÄR Heaven: ARM Fight Dream**
 ## What's translated
 
 - Menus, story dialogue, cards and the Library, the shop, help bars and the battle HUD
-- Text images: the title and loading screens, the HUD, card art
+- Text images like the title and loading screens, the HUD, card art
 - Subtitles for the prologue and ending movies, and for the fighters' lines before and
   after a match
 - Official English names from the anime dub and the Viz manga
