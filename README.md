@@ -2,7 +2,7 @@
 
 A fan translation of **MÄR Heaven: ARM Fight Dream**
 
-**Status:** v1.0 is out. Get it from [Releases](../../releases).
+**Status:** v1.0.1 is out. Get it from [Releases](../../releases).
 
 ## What's translated
 
