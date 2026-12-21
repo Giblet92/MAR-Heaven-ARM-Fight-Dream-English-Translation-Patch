@@ -2,7 +2,7 @@
 
 A fan translation of **MÄR Heaven: ARM Fight Dream**
 
-**Status:** in testing. Get the latest patch from [Releases](../../releases).
+**Status:** v1.0 is out. Get it from [Releases](../../releases).
 
 ## What's translated
 
@@ -29,6 +29,10 @@ Tested in PCSX2.
 ## Reporting problems
 
 Open an [issue](../../issues) with a screenshot, where it happened, and the patch version.
+
+## Credits
+
+English patch by Giblet. MÄR was created by Nobuyuki Anzai; the original game is by Konami and Yuke's.
 
 ## Legal
 
